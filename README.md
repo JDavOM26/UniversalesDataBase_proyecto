@@ -1,4 +1,4 @@
-# Gestión de Seguros - Full-Stack desarrollada en: Spring Boot + Angular + Oracle SQL
+# Gestión de Seguros - Full-Stack desarrollado en: Spring Boot + Angular + Oracle SQL
 
 ## Descripción
 Aplicación full-stack que permite a una aseguradora administrar sus operaciones principales: la venta de pólizas, el registro 
