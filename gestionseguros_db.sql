@@ -7,6 +7,9 @@ CREATE TABLE usuario (
     rol        VARCHAR2(50) NOT NULL
 );
 
+ALTER TABLE usuario add imagen clob;
+
+
 CREATE TABLE paquete (
     id_paquete          NUMBER PRIMARY KEY,
     nombre              VARCHAR2(50) NOT NULL,
